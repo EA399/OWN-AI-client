@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"package": "de.example.helper.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"MinecraftMixin",
+		"GameRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
