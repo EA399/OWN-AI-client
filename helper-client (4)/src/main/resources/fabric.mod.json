@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "helper",
+  "version": "${version}",
+  "name": "Helper Client",
+  "description": "Client-Side Utility Client with many modules",
+  "authors": ["example"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.example.helper.HelperClient"]
+  },
+  "mixins": ["helper.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
